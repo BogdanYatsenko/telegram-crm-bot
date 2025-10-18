@@ -83,3 +83,5 @@ telegram-crm-bot/
 
 ## License
 MIT © 2025 Bogdan Yatsenko
+
+📦 About the migration This repository was migrated as part of my Portfolio Refresh. Originally developed locally; during migration I added README, .env.example, Docker/CI, and minor improvements.
