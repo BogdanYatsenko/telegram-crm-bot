@@ -1,6 +1,6 @@
 # Telegram CRM Bot
 
-A clean, production-ready **Telegram CRM Bot** that collects leads, writes them to **PostgreSQL**, and sends instant **Telegram notifications** to a manager. Built with **Python**, **Flask**, **SQLAlchemy**, and **aiogram**.
+**Telegram CRM Bot** that collects leads, writes them to **PostgreSQL**, and sends instant **Telegram notifications** to a manager. Built with **Python**, **Flask**, **SQLAlchemy**, and **aiogram**.
 
 ## What it does
 - `/start` — greets the user
